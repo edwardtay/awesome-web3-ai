@@ -37,6 +37,7 @@
 | [Swarms](https://github.com/kyegomez/swarms) | 7k | Python | Multi-agent orchestration with Web3 integrations. |
 | [Sendai](https://github.com/sendaifun/solana-agent-kit) | 2k | TypeScript | Solana-native agent toolkit. |
 | [FetchAI uAgents](https://github.com/fetchai/uAgents) | 2k | Python | Lightweight autonomous agent framework by Fetch.ai. |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | MIT | TypeScript | Hosted keyless docs MCP & Ed25519 spend MCP/API for USDT-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20K gift cards & KYT. |
 | [AgentKit](https://github.com/coinbase/agentkit) | 1k | Python | Coinbase toolkit for on-chain AI agents. |
 | [GOAT](https://github.com/goat-sdk/goat) | 1k | TypeScript | Connect AI agents to any on-chain tool. |
 | [Hashgraph Online (HOL)](https://github.com/hashgraph-online/standards-sdk) | 1k | TypeScript | Universal agent registry with UAIDs, peer-to-peer messaging and bridges to A2A and ERC-8004. |
