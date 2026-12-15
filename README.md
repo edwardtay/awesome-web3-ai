@@ -40,7 +40,7 @@
 | [AgentKit](https://github.com/coinbase/agentkit) | 1k | Python | Coinbase toolkit for on-chain AI agents. |
 | [GOAT](https://github.com/goat-sdk/goat) | 1k | TypeScript | Connect AI agents to any on-chain tool. |
 | [Hashgraph Online (HOL)](https://github.com/hashgraph-online/standards-sdk) | 1k | TypeScript | Universal agent registry with UAIDs, peer-to-peer messaging and bridges to A2A and ERC-8004. |
-| [Heurist](https://github.com/heurist-network/heurist-agent-framework) | 832 | Python | Agent framework for AI model hosting and inference. |
+| [Heurist](https://github.com/heurist-network/heurist-agent-framework) | 835 | Python | Agent framework for AI model hosting and inference. |
 | [Daydreams](https://github.com/daydreamsai/daydreams) | 625 | TypeScript | Agent framework for on-chain games and autonomous worlds. |
 | [ZerePy](https://github.com/blorm-network/ZerePy) | 576 | Python | Python framework for deploying crypto AI agents. ⚠️ |
 | [Open Autonomy](https://github.com/valory-xyz/open-autonomy) | 135 | Python | Autonomous agent services framework (Autonolas). |
