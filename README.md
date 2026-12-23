@@ -120,6 +120,7 @@ Alternatives to centralized cloud for AI training and inference.
 | [Griffain](https://griffain.com/) | Natural language trading on Solana. |
 | [MetaMask Agent Wallet](https://github.com/MetaMask/agent-skills) | Self-custodial agent wallet CLI and skills from MetaMask: swaps, bridges, perps, prediction markets, yield and x402 payments, with threat scanning and MEV protection. |
 | [Bankr](https://bankr.bot/terminal?refCode=5FCNDYRH-BNKR) | AI agent that trades, swaps, and launches tokens from chat or X across Base, Solana, and other chains. |
+| [TxGuard](https://github.com/idioma/txguard) | Open-source pre-sign transaction firewall, token honeypot simulator, and EIP-712/x402 signature checker for AI agents across 10 EVM chains & Solana (REST, MCP, A2A; free verdicts + $0.01 USDC x402 reports). |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
