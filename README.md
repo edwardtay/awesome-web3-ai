@@ -158,6 +158,7 @@ The "coprocessor" approach: verifiable AI model execution on-chain.
 | [Kaito AI](https://yaps.kaito.ai/crypto-ai) | Crypto narrative and intelligence tracking. |
 | [SentientMarket](https://sentient.market) | AI agent directory. |
 | [Elfa AI](https://app.elfa.ai/register?referralCode=MJTR1J-KJ) | Social intelligence for crypto: trending tokens, smart-account mentions, and narrative signals via app and API. |
+| [Birdeye Data](https://birdeye.so/data-api) | Onchain token, trade, holder and wallet data on Solana and EVM chains, via API, MCP server, agent skills and x402. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
