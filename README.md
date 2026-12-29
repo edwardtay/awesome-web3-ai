@@ -120,6 +120,7 @@ Alternatives to centralized cloud for AI training and inference.
 | [Griffain](https://griffain.com/) | Natural language trading on Solana. |
 | [MetaMask Agent Wallet](https://github.com/MetaMask/agent-skills) | Self-custodial agent wallet CLI and skills from MetaMask: swaps, bridges, perps, prediction markets, yield and x402 payments, with threat scanning and MEV protection. |
 | [Bankr](https://bankr.bot/terminal?refCode=5FCNDYRH-BNKR) | AI agent that trades, swaps, and launches tokens from chat or X across Base, Solana, and other chains. |
+| [SwapRail](https://github.com/idioma/swaprail) | Open-source non-custodial DEX swap aggregator for AI agents across 10 EVM chains: best-route quotes and unsigned swap transactions the user's own wallet signs (MCP, A2A, REST, x402), with an optional TxGuard pre-sign safety check. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
