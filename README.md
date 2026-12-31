@@ -120,6 +120,7 @@ Alternatives to centralized cloud for AI training and inference.
 | [Griffain](https://griffain.com/) | Natural language trading on Solana. |
 | [MetaMask Agent Wallet](https://github.com/MetaMask/agent-skills) | Self-custodial agent wallet CLI and skills from MetaMask: swaps, bridges, perps, prediction markets, yield and x402 payments, with threat scanning and MEV protection. |
 | [Bankr](https://bankr.bot/terminal?refCode=5FCNDYRH-BNKR) | AI agent that trades, swaps, and launches tokens from chat or X across Base, Solana, and other chains. |
+| [Mira](https://mirafinance.xyz/) | Curates Hyperliquid strategies with AI and quantitative analysis, and helps users build non-custodial portfolios with risk controls. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
